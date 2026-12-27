@@ -2,7 +2,7 @@
 class Takumi < Formula
   desc "Build and test packages across repositories"
   homepage "https://github.com/T-Fizz/takumi"
-  version "1.1.0"
+  version "1.2.0"
   license "AGPL-3.0-only"
 
   head do
@@ -12,23 +12,23 @@ class Takumi < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/T-Fizz/takumi/releases/download/v1.1.0/takumi_1.1.0_darwin_amd64.tar.gz"
-      sha256 "78fe5389d06906677c3a471f1e29f25f48ba078b4ed615902c83778ddc8ab85a"
+      url "https://github.com/T-Fizz/takumi/releases/download/v1.2.0/takumi_1.2.0_darwin_amd64.tar.gz"
+      sha256 "264c7857d88637934e4414973e8727ebaa40352934df42dcabaef34977f4ba61"
     end
     on_arm do
-      url "https://github.com/T-Fizz/takumi/releases/download/v1.1.0/takumi_1.1.0_darwin_arm64.tar.gz"
-      sha256 "49ead83633f61e1eeb55539cda2963adb8ccaf91b436ec4ee4350aedf35e4851"
+      url "https://github.com/T-Fizz/takumi/releases/download/v1.2.0/takumi_1.2.0_darwin_arm64.tar.gz"
+      sha256 "4849f1f6ed77218b5f4d03943e5816fb8e89ceebec0494ef2f6079e1bbfa6834"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/T-Fizz/takumi/releases/download/v1.1.0/takumi_1.1.0_linux_amd64.tar.gz"
-      sha256 "db7b395e20239e1662769dd983011c8a7635612e0684af204916da8143d88c05"
+      url "https://github.com/T-Fizz/takumi/releases/download/v1.2.0/takumi_1.2.0_linux_amd64.tar.gz"
+      sha256 "7088f3d361fd8999bb6be490f02a319a07a049028330e04689771bcd25289abb"
     end
     on_arm do
-      url "https://github.com/T-Fizz/takumi/releases/download/v1.1.0/takumi_1.1.0_linux_arm64.tar.gz"
-      sha256 "b6a47a3fc809bed79de98c85e631c179a7f4c34f1353c210b74324d9887e02f5"
+      url "https://github.com/T-Fizz/takumi/releases/download/v1.2.0/takumi_1.2.0_linux_arm64.tar.gz"
+      sha256 "f6ae56aa58701ffaddbd7c282a1fd4cb9ccab9a4c438c6666d889a9c47f359b4"
     end
   end
 
